@@ -19,8 +19,7 @@ Tests which are known to fail either sometimes or always or depending on the con
 
 Test Name | Failure Environment/Configuration | Notes
 ----------| ----------------------------------| -----
-ABM_AddKernel_MultiTypeMultiSize | Unknown | None
-Unit_hipDeviceGetCacheConfig_FuncTst | all | not implemented
+]Unit_hipDeviceGetCacheConfig_FuncTst | all | not implemented
 Unit_hipEvent | discrete GPUs | Maybe due to counter wrapping? Currently using zeCommandListAppendWriteGlobalTimestamp. see #128
 Unit_hipEventIpc | all | not implemented
 Unit_hipGetDeviceFlags_FuncTst | all | not implemented
