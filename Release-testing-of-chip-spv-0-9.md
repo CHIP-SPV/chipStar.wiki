@@ -27,7 +27,7 @@ Unit_hipGetDeviceFlags_FuncTst | all | not implemented
 Unit_hipGraphAddDependencies_Functional | all | not implemented
 Unit_hipGraphAddEmptyNode_Functional | all | not implemented
 Unit_hipGraphAddMemcpyNode_Functional | all | not implemented
-Unit_hipGraph_BasicFunctional | all | not implemented
+Unit_hipGraph_BasicFunctional | all/causes a hang on discrete Intel GPUs | not implemented/ hangs on `zeCommandQueueSynchronize`
 Unit_hipGraph_SimpleGraphWithKernel | all | not implemented
 Unit_hipHostMalloc_Coherent | all | support for `hipHostMallocCoherent` not implemented
 Unit_hipHostMalloc_NonCoherent | all | support for `hipHostMallocNonCoherent` not implemented
