@@ -20,33 +20,33 @@ Tests which are known to fail either sometimes or always or depending on the con
 Test Name | Failure Environment/Configuration | Notes
 ----------| ----------------------------------| -----
 ABM_AddKernel_MultiTypeMultiSize | Unknown | None
-Unit_hipDeviceGetCacheConfig_FuncTst | Unknown | None
-Unit_hipEvent | Unknown | None
-Unit_hipEventIpc | Unknown | None
-Unit_hipGetDeviceFlags_FuncTst | Unknown | None
-Unit_hipGraphAddDependencies_Functional | Unknown | None
-Unit_hipGraphAddEmptyNode_Functional | Unknown | None
-Unit_hipGraphAddMemcpyNode_Functional | Unknown | None
-Unit_hipGraph_BasicFunctional | Unknown | None
-Unit_hipGraph_SimpleGraphWithKernel | Unknown | None
-Unit_hipHostMalloc_Coherent | Unknown | None
-Unit_hipHostMalloc_NonCoherent | Unknown | None
+Unit_hipDeviceGetCacheConfig_FuncTst | all | not implemented
+Unit_hipEvent | discrete GPUs | Maybe due to counter wrapping? Currently using zeCommandListAppendWriteGlobalTimestamp. see #128
+Unit_hipEventIpc | all | not implemented
+Unit_hipGetDeviceFlags_FuncTst | all | not implemented
+Unit_hipGraphAddDependencies_Functional | all | not implemented
+Unit_hipGraphAddEmptyNode_Functional | all | not implemented
+Unit_hipGraphAddMemcpyNode_Functional | all | not implemented
+Unit_hipGraph_BasicFunctional | all | not implemented
+Unit_hipGraph_SimpleGraphWithKernel | all | not implemented
+Unit_hipHostMalloc_Coherent | all | support for `hipHostMallocCoherent` not implemented
+Unit_hipHostMalloc_NonCoherent | all | support for `hipHostMallocNonCoherent` not implemented
 Unit_hipMemcpyAsync_hipMultiMemcpyMultiThread | Unknown | None
-Unit_hipMemPrefetchAsync_NonPageSz | Unknown | None
+Unit_hipMemPrefetchAsync_NonPageSz | all | unimplemented
 Unit_hipMemsetAsync_SetMemoryWithOffset | Unknown | None
 Unit_hipMemset_SetMemoryWithOffset | Unknown | None
-Unit_hipOccupancyMaxActiveBlocksPerMultiprocessor_Negative | Unknown | None
-Unit_hipOccupancyMaxActiveBlocksPerMultiprocessor_rangeValidation | Unknown | None
-Unit_hipOccupancyMaxPotentialBlockSize_rangeValidation | Unknown | None
-Unit_hipStreamCreateWithPriority_ValidateWithEvents | Unknown | None
-Unit_AnyAll_CompileTest | Unknown | None
-Unit_ballot | Unknown | None
-Unit_deviceFunctions_CompileTest___fmaf_ieee | Unknown | None
-Unit_deviceFunctions_CompileTest___funnelshift | Unknown | None
-Unit_funnelshift | Unknown | None
-Unit_syncthreads_and | Unknown | None
-Unit_syncthreads_count | Unknown | None
-Unit_syncthreads_or | Unknown | None
+Unit_hipOccupancyMaxActiveBlocksPerMultiprocessor_Negative | all | not implemented
+Unit_hipOccupancyMaxActiveBlocksPerMultiprocessor_rangeValidation | all | not implemented
+Unit_hipOccupancyMaxPotentialBlockSize_rangeValidation | all | not implemented
+Unit_hipStreamCreateWithPriority_ValidateWithEvents | discrete GPUs | relies on event timings being correct and the event unit test itself currently fails. see #128
+Unit_AnyAll_CompileTest | all | kernel contains a call to a device function which doesn't have an implementation
+Unit_ballot | all | incorrect result, reason unknown
+Unit_deviceFunctions_CompileTest___fmaf_ieee | all | not implemented
+Unit_deviceFunctions_CompileTest___funnelshift | all | not implemented
+Unit_funnelshift | all | incorrect result, reason unknown
+Unit_syncthreads_and | all | incorrect result, reason unknown
+Unit_syncthreads_count | all | incorrect result, reason unknown
+Unit_syncthreads_or | all | incorrect result, reason unknown
 
 
 
