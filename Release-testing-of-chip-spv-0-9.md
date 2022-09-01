@@ -31,14 +31,15 @@ Unit_hipGraph_BasicFunctional | all/causes a hang on discrete Intel GPUs | not i
 Unit_hipGraph_SimpleGraphWithKernel | all | not implemented
 Unit_hipHostMalloc_Coherent | all | support for `hipHostMallocCoherent` not implemented
 Unit_hipHostMalloc_NonCoherent | all | support for `hipHostMallocNonCoherent` not implemented
-Unit_hipMemcpyAsync_hipMultiMemcpyMultiThread | Unknown | None
+Unit_hipMemcpyAsync_hipMultiMemcpyMultiThread | all | unknown
+Unit_hipMemcpyAsync_hipMultiMemcpyMultiThreadMultiStream | all | unknown
 Unit_hipMemPrefetchAsync_NonPageSz | all | unimplemented
-Unit_hipMemsetAsync_SetMemoryWithOffset | Unknown | None
-Unit_hipMemset_SetMemoryWithOffset | Unknown | None
+Unit_hipMemsetAsync_SetMemoryWithOffset | all | hipMemsetD16 see #132
+Unit_hipMemset_SetMemoryWithOffset | all | hipMemsetD16 see #132
 Unit_hipOccupancyMaxActiveBlocksPerMultiprocessor_Negative | all | not implemented
 Unit_hipOccupancyMaxActiveBlocksPerMultiprocessor_rangeValidation | all | not implemented
 Unit_hipOccupancyMaxPotentialBlockSize_rangeValidation | all | not implemented
-Unit_hipStreamCreateWithPriority_ValidateWithEvents | discrete GPUs | relies on event timings being correct and the event unit test itself currently fails. see #128
+Unit_hipStreamCreateWithPriority_ValidateWithEvents | all | unknown
 Unit_AnyAll_CompileTest | all | kernel contains a call to a device function which doesn't have an implementation
 Unit_ballot | all | incorrect result, reason unknown
 Unit_deviceFunctions_CompileTest___fmaf_ieee | all | not implemented
