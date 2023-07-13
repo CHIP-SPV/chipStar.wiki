@@ -13,9 +13,9 @@ In addition to running check.py tests on the build dir, please test also the ins
 
 date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | --------- | ------------ | ------
-2023-07-13  | Pekka   | Ubuntu 22.04.2 LTS | level0   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [31 tests failed](https://github.com/CHIP-SPV/chipStar/issues/539) out of 957             | [Debug build](https://github.com/CHIP-SPV/chipStar/issues/538) was the default
 2023-07-12  | mbabej   | Ubuntu 22.04.2 LTS | level0   | Intel(R)  UHD Graphics 770 | 15.0.7       | libCEED / `make BACKENDS=/gpu/hip/ref test`  |  all tests PASS  | libCEED built against installed chipStar
-
+2023-07-13  | pjaaskel   | Ubuntu 22.04.2 LTS | level0   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [31 tests failed](https://github.com/CHIP-SPV/chipStar/issues/539) out of 957             | [Debug build](https://github.com/CHIP-SPV/chipStar/issues/538) was the default
+2023-07-13  | pjaaskel | Ubuntu 22.04.2 LTS | opencl   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [5 tests failed](https://github.com/CHIP-SPV/chipStar/issues/555) out of 908, also [542](https://github.com/CHIP-SPV/chipStar/issues/542)             
 
 ##### Known Issues / Flaky Tests
 
