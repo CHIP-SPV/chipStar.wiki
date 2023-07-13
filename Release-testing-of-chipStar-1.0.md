@@ -13,7 +13,8 @@ In addition to running check.py tests on the build dir, please test also the ins
 
 date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | --------- | ------------ | ------
-2023-07-13  | Pekka   | Ubuntu 22.04.2 LTS | level0   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.6       | check.py  | [31 tests failed]() out of 957             | [Debug build](https://github.com/CHIP-SPV/chipStar/issues/538) was the default
+2023-07-13  | Pekka   | Ubuntu 22.04.2 LTS | level0   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [31 tests failed](https://github.com/CHIP-SPV/chipStar/issues/539) out of 957             | [Debug build](https://github.com/CHIP-SPV/chipStar/issues/538) was the default
+
 
 
 ##### Known Issues / Flaky Tests
