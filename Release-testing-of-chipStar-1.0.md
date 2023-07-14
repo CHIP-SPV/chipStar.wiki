@@ -14,6 +14,7 @@ In addition to running check.py tests on the build dir, please test also the ins
 date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | --------- | ------------ | ------
 2023-07-14  | pjaaskel | Ubuntu 22.04.2 LTS | opencl   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [13 tests failed](https://github.com/CHIP-SPV/chipStar/issues/548) out of 908 | 
+2023-07-14  | pjaaskel | Ubuntu 22.04.2 LTS | level0   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [18 tests failed](https://github.com/CHIP-SPV/chipStar/issues/549) out of 957 | 
 
 
 ## 1.0 release candidate 1
