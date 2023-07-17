@@ -13,12 +13,13 @@ In addition to running check.py tests on the build dir, please test also the ins
 
 date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | --------- | ------------ | ------
-2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | level0   | Intel(R)  UHD Graphics 770 | 15.0.7       | check.py igpu level0 | 1 tests failed out of 956 | vadd_hip fails on this hardware
-2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | opencl   | Intel(R)  UHD Graphics 770 | 15.0.7       | check.py igpu opencl | 1 tests failed out of 957 | vadd_hip fails on this hardware
+2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | level0   | Intel(R)  UHD Graphics 770 | 15.0.7       | check.py igpu level0 | 1 tests failed out of 956 | vadd_hip fails
+2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | opencl   | Intel(R)  UHD Graphics 770 | 15.0.7       | check.py igpu opencl | 1 tests failed out of 957 | vadd_hip fails
 2023-07-17  | mbabej   | Linux Mint 21 | level0   | Intel(R) Arc(TM) A750 | 15.0.7       | check.py dgpu level0 | 0 tests failed out of 953 |
 2023-07-17  | mbabej   | Linux Mint 21 | opencl   | Intel(R) Arc(TM) A750 | 15.0.7       | check.py dgpu opencl | 0 tests failed out of 904 |
 2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | level0   | i7 1185-G7 / Intel(R) Iris(R) Xe | 15.0.7       | check.py igpu level0 | 0 tests failed out of 956 |
 2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | opencl   | i7 1185-G7 / Intel(R) Iris(R) Xe | 15.0.7       | check.py igpu opencl | 0 tests failed out of 957 |
+2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | opencl   | Intel(R) Core(TM) i9-12900 | 15.0.7       | check.py cpu opencl | 1 tests failed out of 952 | vadd_hip fails
 2023-07-17  | pjaaskel | Ubuntu 22.04.2 LTS | opencl   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [12 tests failed](https://github.com/CHIP-SPV/chipStar/issues/552) out of 908 | 
 2023-07-17  | pjaaskel | Ubuntu 22.04.2 LTS | level0   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [18 tests failed](https://github.com/CHIP-SPV/chipStar/issues/553) out of 957 | 
 
@@ -42,3 +43,4 @@ date        | tester  | OS       | CHIP Backend | Hardware                      
 
 Test Name            | Failure Environment/Configuration | Notes
 -------------------- | ----------------------------------| ---------------------------------------
+vadd_hip             | Ubuntu 22.04 + Intel i9-12900     | known issue in the test
