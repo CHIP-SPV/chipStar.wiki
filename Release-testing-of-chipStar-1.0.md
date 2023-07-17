@@ -15,7 +15,8 @@ date        | tester  | OS       | CHIP Backend | Hardware                      
 ---         | ---     | ---      | --------     | ------                              | ------------ | --------- | ------------ | ------
 2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | level0   | Intel(R)  UHD Graphics 770 | 15.0.7       | check.py igpu level0 | 1 tests failed out of 956 | vadd_hip fails on this hardware
 2023-07-17  | mbabej   | Ubuntu 22.04.2 LTS | opencl   | Intel(R)  UHD Graphics 770 | 15.0.7       | check.py igpu opencl | 1 tests failed out of 957 | vadd_hip fails on this hardware
-
+2023-07-17  | mbabej   | Linux Mint 21 | level0   | Intel(R) Arc(TM) A750 | 15.0.7       | check.py dgpu level0 | 0 tests failed out of 953 |
+2023-07-17  | mbabej   | Linux Mint 21 | opencl   | Intel(R) Arc(TM) A750 | 15.0.7       | check.py dgpu opencl | 0 tests failed out of 904 |
 
 ## 1.0 release candidate 2
 
