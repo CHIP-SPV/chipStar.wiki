@@ -24,6 +24,7 @@ date        | tester  | OS       | CHIP Backend | Hardware                      
 2023-07-17  | pjaaskel | Ubuntu 22.04.2 LTS | opencl   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [12 tests failed](https://github.com/CHIP-SPV/chipStar/issues/552) out of 908 | 
 2023-07-17  | pjaaskel | Ubuntu 22.04.2 LTS | level0   | Intel(R) Data Center GPU Max 1100 (Intel Dev Cloud) | 16.0.5       | check.py  | [18 tests failed](https://github.com/CHIP-SPV/chipStar/issues/553) out of 957 | 
 2023-07-17  | mbabej | SLES 15 SP3 | level0   | Intel(R) Data Center GPU Max 1550 | 16.0.5       | check.py dgpu level0 | 17 tests failed out of 953 | 
+2023-07-17  | mbabej | SLES 15 SP3 | opencl   | Intel(R) Data Center GPU Max 1550 | 16.0.5       | check.py dgpu opencl | 8 tests failed out of 904 | 
 
 ## 1.0 release candidate 2
 
