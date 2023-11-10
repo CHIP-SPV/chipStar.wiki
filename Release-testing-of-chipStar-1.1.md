@@ -12,7 +12,7 @@ please check the "Known Issues" section below.
 
 In addition to running check.py tests on the build dir, please test also the installation by compiling a CUDA/HIP program of interest using the installed hipcc and running the resulting binary. 
 
-## 1.0 release candidate 1
+## 1.1 release candidate 1
 
 date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran            | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | ---------            | ------------ | ------
