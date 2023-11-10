@@ -12,12 +12,14 @@ please check the "Known Issues" section below.
 
 In addition to running check.py tests on the build dir, please test also the installation by compiling a CUDA/HIP program of interest using the installed hipcc and running the resulting binary. 
 
-## 1.1 release candidate 1
+## Release Candidate 1
 
-date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran            | results      | notes
+date        | tester  | OS       | CHIP Backend | Device                            | LLVM version | Tests ran            | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | ---------            | ------------ | ------
-2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | level0   | Iris Xe Graphics             | 17.0.0       | check.py igpu level0 | 992 tests passed  | tested MatrixMultiply with installed hipcc
-2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   | Iris Xe Graphics             | 17.0.0       | check.py igpu level0 | 993 tests passed  |
+2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | level0   | Iris Xe Graphics             | 17.0.0       | check.py igpu level0-reg | 992 tests passed  | tested MatrixMultiply with installed hipcc
+2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   | Iris Xe Graphics             | 17.0.0       | check.py igpu opencl | 993 tests passed  |
+2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   |  11th Gen Intel(R) Core(TM) i7 (Intel CPU OpenCL driver) | 17.0.0       | check.py cpu opencl | 987 tests passed  |
+
 
 ## Known Issues
 
