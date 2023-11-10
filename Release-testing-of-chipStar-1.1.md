@@ -19,6 +19,7 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | level0   | Iris Xe Graphics             | 17.0.0       | check.py igpu level0-reg | 992 tests passed  | tested MatrixMultiply with installed hipcc
 2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   | Iris Xe Graphics             | 17.0.0       | check.py igpu opencl | 993 tests passed  |
 2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   |  11th Gen Intel(R) Core(TM) i7 (Intel CPU OpenCL driver) | 17.0.0       | check.py cpu opencl | 987 tests passed  |
+2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | level0   | Iris Xe Graphics             | 16.0.6       | check.py igpu level0-reg | 992 tests passed  | 
 
 
 ## Known Issues
