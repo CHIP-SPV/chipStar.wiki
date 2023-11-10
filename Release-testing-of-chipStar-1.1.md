@@ -1,0 +1,24 @@
+# Release testing of chipStar 1.1
+
+Current release blockers are [here.](https://github.com/CHIP-SPV/chipStar/milestone/3)
+
+When testing, please follow the build instructions in [README.md](https://github.com/CHIP-SPV/chipStar/blob/Release-1.1/README.md) to get the instructions tested as well.
+
+Note that LLVM 15.0-17.0 are officially supported by this release.
+
+Please summarize your results to the table below. In case of problems,
+create a github issue, or notify a chipStar developer. Before you do that,
+please check the "Known Issues" section below.
+
+In addition to running check.py tests on the build dir, please test also the installation by compiling a CUDA/HIP program of interest using the installed hipcc and running the resulting binary. 
+
+## 1.0 release candidate 1
+
+date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran            | results      | notes
+---         | ---     | ---      | --------     | ------                              | ------------ | ---------            | ------------ | ------
+2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | level0   | Iris Xe Graphics             | 17.0.7       | check.py igpu level0 |  | 
+
+## Known Issues
+
+Test Name            | Failure Environment/Configuration | Notes
+-------------------- | ----------------------------------| ---------------------------------------
