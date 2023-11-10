@@ -16,7 +16,8 @@ In addition to running check.py tests on the build dir, please test also the ins
 
 date        | tester  | OS       | CHIP Backend | Hardware                            | LLVM version | Tests ran            | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | ---------            | ------------ | ------
-2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | level0   | Iris Xe Graphics             | 17.0.7       | check.py igpu level0 | 992 tests passed  | tested MatrixMultiply with installed hipcc
+2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | level0   | Iris Xe Graphics             | 17.0.0       | check.py igpu level0 | 992 tests passed  | tested MatrixMultiply with installed hipcc
+2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   | Iris Xe Graphics             | 17.0.0       | check.py igpu level0 | 993 tests passed  |
 
 ## Known Issues
 
