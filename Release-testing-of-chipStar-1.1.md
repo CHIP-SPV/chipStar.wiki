@@ -1,6 +1,6 @@
 # Release testing of chipStar 1.1
 
-Current release blockers are [here.](https://github.com/CHIP-SPV/chipStar/milestone/3)
+Current release blockers are [here.](https://github.com/CHIP-SPV/chipStar/milestone/4)
 
 When testing, please follow the build instructions in [README.md](https://github.com/CHIP-SPV/chipStar/blob/Release-1.1/README.md) to get the instructions tested as well.
 
