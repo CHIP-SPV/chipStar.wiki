@@ -26,7 +26,7 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-11-14  | mbabej | Ubuntu 22.04.3 LTS | OpenCL   | Iris Xe Graphics    | 15.0.7       | check.py igpu opencl | 993 tests passed  |
 2023-11-14  | mbabej | Ubuntu 22.04.3 LTS | Level0   | Iris Xe Graphics    | 15.0.7       | check.py igpu level0-reg | 990 of 992 tests passed  | TestHiprtcCPPKernels and TestHiprtcOptions failed |
 2023-11-14  | mbabej | SLES 15 SP4 | OpenCL | Intel(R) Data Center GPU Max  | 16.0.5       | check.py dgpu opencl     | N tests passed  |
-2023-11-14  | mbabej | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 16.0.5       | check.py dgpu level0-imm | 956 of 958 tests passed | syncthreadsExitedThreads (Timeout) and hip_async_binomial (Failed) |
+2023-11-14  | mbabej | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 16.0.5       | check.py dgpu level0-imm | 954 of 958 tests passed | syncthreadsExitedThreads (Timeout), firstTouch (Failed), memcpy3D (Failed), TestIndirectMappedHostAlloc (Failed) |
 
 
 ## Known Issues
