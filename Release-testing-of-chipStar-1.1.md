@@ -24,7 +24,7 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   |  11th Gen Intel(R) Core(TM) i7 (Intel CPU OpenCL driver) | 16.0.6       | check.py cpu opencl | 987 tests passed  |
 2023-11-10  | pjaaskel | Ubuntu 22.04.3 LTS | OpenCL   |  11th Gen Intel(R) Core(TM) i7 (PoCL-CPU) | 16.0.6       | check.py cpu opencl | 955 tests passed  |
 2023-11-14  | mbabej | Ubuntu 22.04.3 LTS | OpenCL   | Iris Xe Graphics    | 15.0.7       | check.py igpu opencl | 993 tests passed  |
-2023-11-14  | mbabej | Ubuntu 22.04.3 LTS | Level0   | Iris Xe Graphics    | 15.0.7       | check.py igpu level0-reg | 990 of 992 tests passed  | TestHiprtcCPPKernels and TestHiprtcOptions failed
+2023-11-14  | mbabej | Ubuntu 22.04.3 LTS | Level0   | Iris Xe Graphics    | 15.0.7       | check.py igpu level0-reg | 990 of 992 tests passed  | TestHiprtcCPPKernels and TestHiprtcOptions failed |
 
 ## Known Issues
 
