@@ -20,6 +20,8 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-12-20  | pvelesko | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 17.0.0       | check.py dgpu level0-imm | 99% tests passed, 6 tests failed out of 963 | Unit_hipMultiThreadStreams2 (Subprocess aborted), firstTouch (Failed), syncthreadsExitedThreads (Timeout), TestIndirectMappedHostAlloc (Failed), TestBallot (Not Run), hip_async_binomial (Failed) |
 2023-12-20 | pjaaskel | Ubuntu 22.04 | Level0/imm | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu level0-imm | [20 tests failed out of 999](https://github.com/CHIP-SPV/chipStar/issues/733) 
 2023-12-20 | pjaaskel | Ubuntu 22.04 | Level0/reg | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu level0-reg | 2 tests failed out of 997 | sycl_chip_interop and sycl_chip_interop_usm
+2023-12-20 | pjaaskel | Ubuntu 22.04 | OpenCL | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu opencl | 997 tests OK |
+
 
 ## Release Candidate 1
 
