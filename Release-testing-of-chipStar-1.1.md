@@ -21,11 +21,11 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-12-20 | pjaaskel | Ubuntu 22.04 | Level0/imm | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu level0-imm | [20 tests failed out of 999](https://github.com/CHIP-SPV/chipStar/issues/733) 
 2023-12-20 | pjaaskel | Ubuntu 22.04 | Level0/reg | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu level0-reg | 2 tests failed out of 997 | sycl_chip_interop and sycl_chip_interop_usm
 2023-12-20 | pjaaskel | Ubuntu 22.04 | OpenCL | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu opencl | 997 tests OK |
+2023-12-20 | mbabej | Ubuntu 22.04 | Level0/imm | Intel(R) Data Center GPU Max 1550 | 17.0.0       | check.py dgpu level0-imm     | 6 tests failed out of 963
+2023-12-20 | mbabej | Ubuntu 22.04 | OpenCL | Intel(R) Data Center GPU Max 1550 | 17.0.0       | check.py dgpu OpenCL    |  86% tests passed, 129 tests failed out of 950 | crashes inside libigc, __hipUnregisterFatBinary -> CHIPBackendOpenCL::~CHIPBackendOpenCL() ->CHIPDeviceOpenCL::~CHIPDeviceOpenCL() -> CHIPModuleOpenCL::~CHIPModuleOpenCL() -> CHIPKernelOpenCL::~CHIPKernelOpenCL()
 
 
 ## Release Candidate 1
-
-
 
 date        | tester  | OS       | CHIP Backend | Device                            | LLVM version | Tests ran            | results      | notes
 ---         | ---     | ---      | --------     | ------                              | ------------ | ---------            | ------------ | ------
