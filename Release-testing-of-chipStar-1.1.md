@@ -15,7 +15,9 @@ In addition to running check.py tests on the build dir, please test also the ins
 ## Release Candidate 3
 
 date        | tester  | OS       | CHIP Backend | Device                            | LLVM version | Tests ran            | results      | notes
-
+---         | ---     | ---      | --------     | ------                              | ------------ | ---------            | ------------ | ------
+2023-12-20  | pvelesko | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 17.0.0       | check.py dgpu level0-reg | 99% tests passed, 6 tests failed out of 958 | Unit_hipMultiThreadStreams2 (Subprocess aborted), firstTouch (Failed), syncthreadsExitedThreads (Timeout) ,TestIndirectMappedHostAlloc (Failed), TestBallot (Not Run), hip_async_binomial (Failed)|
+2023-12-20  | pvelesko | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 17.0.0       | check.py dgpu level0-imm | 99% tests passed, 6 tests failed out of 963 | Unit_hipMultiThreadStreams2 (Subprocess aborted), firstTouch (Failed), syncthreadsExitedThreads (Timeout), TestIndirectMappedHostAlloc (Failed), TestBallot (Not Run), hip_async_binomial (Failed) |
 ## Release Candidate 1
 
 date        | tester  | OS       | CHIP Backend | Device                            | LLVM version | Tests ran            | results      | notes
@@ -31,8 +33,7 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-11-14  | mbabej | Ubuntu 22.04.3 LTS | Level0   | Iris Xe Graphics    | 15.0.7       | check.py igpu level0-reg | 990 of 992 tests passed  | TestHiprtcCPPKernels and TestHiprtcOptions failed |
 2023-11-14  | mbabej | SLES 15 SP4 | OpenCL | Intel(R) Data Center GPU Max  | 16.0.5       | check.py dgpu opencl     | 946 of 948 tests passed | syncthreadsExitedThreads (Timeout), Unit_hipStreamAddCallback_WithCreatedStream (Timeout) |
 2023-11-14  | mbabej | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 16.0.5       | check.py dgpu level0-imm | 954 of 958 tests passed | syncthreadsExitedThreads (Timeout), firstTouch (Failed), memcpy3D (Failed), TestIndirectMappedHostAlloc (Failed) |
-2023-12-20  | pvelesko | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 17.0.0       | check.py dgpu level0-reg | 99% tests passed, 6 tests failed out of 958 | Unit_hipMultiThreadStreams2 (Subprocess aborted), firstTouch (Failed), syncthreadsExitedThreads (Timeout) ,TestIndirectMappedHostAlloc (Failed), TestBallot (Not Run), hip_async_binomial (Failed)|
-2023-12-20  | pvelesko | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 17.0.0       | check.py dgpu level0-imm | 99% tests passed, 6 tests failed out of 963 | Unit_hipMultiThreadStreams2 (Subprocess aborted), firstTouch (Failed), syncthreadsExitedThreads (Timeout), TestIndirectMappedHostAlloc (Failed), TestBallot (Not Run), hip_async_binomial (Failed) |
+
 
 ## Known Issues
 
