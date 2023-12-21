@@ -24,6 +24,7 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-12-20 | mbabej | Ubuntu 22.04 | Level0/imm | Intel(R) Data Center GPU Max 1550 | 17.0.0       | check.py dgpu level0-imm     | 6 tests failed out of 963
 2023-12-20 | mbabej | Ubuntu 22.04 | OpenCL | Intel(R) Data Center GPU Max 1550 | 17.0.0       | check.py dgpu OpenCL    |  86% tests passed, 129 tests failed out of 950 | crashes inside libigc, __hipUnregisterFatBinary -> CHIPBackendOpenCL::~CHIPBackendOpenCL() ->CHIPDeviceOpenCL::~CHIPDeviceOpenCL() -> CHIPModuleOpenCL::~CHIPModuleOpenCL() -> CHIPKernelOpenCL::~CHIPKernelOpenCL()
 2023-12-21 | pjaaskel | Ubuntu 22.04 | OpenCL | PoCL-CPU on Intel(R) Core(TM) i7 | 17.0.0 | check.py cpu pocl | 960 tests OK |
+2023-12-21 | pjaaskel | Ubuntu 22.04 | OpenCL | Intel CPU OpenCL on Intel(R) Core(TM) i7 | 17.0.0 | check.py cpu opencl | 992 tests OK |
 
 
 ## Release Candidate 1
