@@ -12,6 +12,8 @@ please check the "Known Issues" section below.
 
 In addition to running check.py tests on the build dir, please test also the installation by compiling a CUDA/HIP program of interest using the installed hipcc and running the resulting binary. 
 
+**Please do not add failing tests to notes but create an issue for tracking them.**
+
 ## Release Candidate 3
 
 date        | tester  | OS       | CHIP Backend | Device                            | LLVM version | Tests ran            | results      | notes
@@ -19,7 +21,7 @@ date        | tester  | OS       | CHIP Backend | Device                        
 2023-12-20  | pvelesko | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 17.0.0       | check.py dgpu level0-reg | 99% tests passed, 6 tests failed out of 958 | Unit_hipMultiThreadStreams2 (Subprocess aborted), firstTouch (Failed), syncthreadsExitedThreads (Timeout) ,TestIndirectMappedHostAlloc (Failed), TestBallot (Not Run), hip_async_binomial (Failed)|
 2023-12-20  | pvelesko | SLES 15 SP4 | Level0 | Intel(R) Data Center GPU Max  | 17.0.0       | check.py dgpu level0-imm | 99% tests passed, 6 tests failed out of 963 | Unit_hipMultiThreadStreams2 (Subprocess aborted), firstTouch (Failed), syncthreadsExitedThreads (Timeout), TestIndirectMappedHostAlloc (Failed), TestBallot (Not Run), hip_async_binomial (Failed) |
 2023-12-20 | pjaaskel | Ubuntu 22.04 | Level0/imm | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu level0-imm | [20 tests failed out of 999](https://github.com/CHIP-SPV/chipStar/issues/733) 
-2023-12-20 | pjaaskel | Ubuntu 22.04 | Level0/reg | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu level0-reg | [2 tests](https://github.com/CHIP-SPV/chipStar/issues/733) failed out of 997 | sycl_chip_interop and sycl_chip_interop_usm
+2023-12-20 | pjaaskel | Ubuntu 22.04 | Level0/reg | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu level0-reg, hipcc MatrixMultiply.cpp | [2 tests](https://github.com/CHIP-SPV/chipStar/issues/733) failed out of 997 | sycl_chip_interop and sycl_chip_interop_usm
 2023-12-20 | pjaaskel | Ubuntu 22.04 | OpenCL | Intel TigerLake-LP GT2 | 17.0.0 | check.py igpu opencl | 997 tests OK |
 2023-12-20 | mbabej | Ubuntu 22.04 | Level0/imm | Intel(R) Data Center GPU Max 1550 | 17.0.0       | check.py dgpu level0-imm     | 6 tests failed out of 963
 2023-12-20 | mbabej | Ubuntu 22.04 | OpenCL | Intel(R) Data Center GPU Max 1550 | 17.0.0       | check.py dgpu OpenCL    |  86% tests passed, 129 tests failed out of 950 | crashes inside libigc, __hipUnregisterFatBinary -> CHIPBackendOpenCL::~CHIPBackendOpenCL() ->CHIPDeviceOpenCL::~CHIPDeviceOpenCL() -> CHIPModuleOpenCL::~CHIPModuleOpenCL() -> CHIPKernelOpenCL::~CHIPKernelOpenCL()
