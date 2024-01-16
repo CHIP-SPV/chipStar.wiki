@@ -14,6 +14,11 @@ In addition to running check.py tests on the build dir, please test also the ins
 
 **Please do not add failing tests to notes but create an issue for tracking them.**
 
+## Release Candidate 4
+
+date        | tester  | OS       | Backend/Device                            | LLVM ver | Tests ran            | results/issue| 
+---         | ---     | ---      | --------------                            | -------- | ---------            | ------------ | 
+
 ## Release Candidate 3
 
 date        | tester  | OS       | CHIP Backend | Device                            | LLVM version | Tests ran            | results      | notes
