@@ -12,7 +12,7 @@ please check the "Known Issues" section below.
 
 In addition to running check.py tests on the build dir, please test also the installation by compiling a CUDA/HIP program of interest using the installed hipcc and running the resulting binary. 
 
-**Please do not add failing tests to notes but create an issue for tracking them.**
+**Please do not add failing tests to notes but create an issue for tracking them to keep the table compact.**
 
 ## Release Candidate 4
 
