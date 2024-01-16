@@ -16,9 +16,10 @@ In addition to running check.py tests on the build dir, please test also the ins
 
 ## Release Candidate 4
 
-date        | tester  | OS       | Backend/Device                            | LLVM ver | Driver ver |  Tests ran            | results/issue| 
----         | ---     | ---      | --------------                            | -------- | ---------  | ---------             | ------------ | 
-2024-01-16 | mbabej | Ubuntu 22.04 | Level0-reg / Intel Xe GT2 /Tigerlake      | 15.0.0   | 23.30.26918.9 |  check.py dgpu level0-reg | 0 tests failed out of 993
+date        | tester  | OS           | Backend/Device                       | LLVM ver | Driver ver |  Tests ran            | results/issue | 
+---         | ---     | ---          | --------------                       | -------- | ---------  | ---------             | ------------- | 
+2024-01-16 | pjaaskel | Ubuntu 22.04 | OpenCL Intel TigerLake-LP GT2        | 17.0.0   |            | igpu opencl           | 997 tests OK  |
+2024-01-16 | mbabej   | Ubuntu 22.04 | Level0-reg / Intel Xe GT2 /Tigerlake | 15.0.0   | 23.30.26918.9 |  check.py dgpu level0-reg | 0 tests failed out of 993
 2024-01-16 | mbabej | Ubuntu 22.04 | OpenCL / Intel Xe GT2 /Tigerlake      | 15.0.0   | 23.30.26918.9 |  check.py dgpu level0-reg | 12 tests failed out of 993 (texture related tests)
 
 
