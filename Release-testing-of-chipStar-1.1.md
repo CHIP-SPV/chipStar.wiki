@@ -21,7 +21,7 @@ date        | tester  | OS           | Backend/Device                       | LL
 2024-01-16 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel TigerLake-LP GT2      | 17.0.0   |            | igpu opencl           | 997 tests OK  |
 2024-01-16 | mbabej   | Ubuntu 22.04 | Level0-reg / Intel Xe GT2 /Tigerlake | 15.0.0   | 23.30.26918.9 |  check.py igpu | 0 tests failed out of 993
 2024-01-16 | mbabej | Ubuntu 22.04 | OpenCL / Intel Xe GT2 /Tigerlake      | 15.0.0   | 23.30.26918.9 |  check.py igpu | 12 tests failed out of 993 ([texture related tests](https://github.com/CHIP-SPV/chipStar/issues/757))
-2024-01-17 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel Core(TM) i7-1185G7    | 17.0.0   | PoCL main da55b4, LLVM 16 | cpu pocl           | 12 tests failed out of 960 (texture related tests) |
+2024-01-17 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel Core(TM) i7-1185G7    | 17.0.0   | PoCL main da55b4, LLVM 16 | cpu pocl           | 960 tests OK |
 2024-01-17 | pjaaskel | Ubuntu 22.04 | Level0-reg / Intel TigerLake-LP GT2  | 17.0.0   |            | igpu l0-reg           | 995 tests OK  |
 2024-01-17 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel Core(TM) i7-1185G7    | 17.0.0   | Intel CPU driver | cpu opencl          | 992 tests OK |
 
