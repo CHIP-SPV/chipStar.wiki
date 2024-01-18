@@ -24,7 +24,10 @@ date        | tester  | OS           | Backend/Device                       | LL
 2024-01-17 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel Core(TM) i7-1185G7    | 17.0.0   | PoCL main da55b4, LLVM 16 | cpu pocl           | 960 tests OK |
 2024-01-17 | pjaaskel | Ubuntu 22.04 | Level0-reg / Intel TigerLake-LP GT2  | 17.0.0   |            | igpu l0-reg /  hipcc MatrixMultiply.cpp -o matm && ./matm          | 995 tests OK  |
 2024-01-17 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel Core(TM) i7-1185G7    | 17.0.0   | Intel CPU driver | cpu opencl          | 992 tests OK |
-
+2024-01-18 | pvelesko | Ubuntu 22.04 | OpenCL / Aurora    | 17.0.0   | intel_compute_runtime/release/.stable-775.20 | dgpu opencl          | The following tests FAILED:
+	356 - Unit_hipMultiThreadStreams2 (Subprocess aborted)
+	378 - syncthreadsExitedThreads (Timeout)
+	424 - TestIndirectMappedHostAlloc (Failed) |
 
 ## Release Candidate 3
 
