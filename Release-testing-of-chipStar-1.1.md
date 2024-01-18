@@ -24,7 +24,7 @@ date        | tester  | OS           | Backend/Device                       | LL
 2024-01-17 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel Core(TM) i7-1185G7    | 17.0.0   | PoCL main da55b4, LLVM 16 | cpu pocl           | 960 tests OK |
 2024-01-17 | pjaaskel | Ubuntu 22.04 | Level0-reg / Intel TigerLake-LP GT2  | 17.0.0   |            | igpu l0-reg /  hipcc MatrixMultiply.cpp -o matm && ./matm          | 995 tests OK  |
 2024-01-17 | pjaaskel | Ubuntu 22.04 | OpenCL / Intel Core(TM) i7-1185G7    | 17.0.0   | Intel CPU driver | cpu opencl          | 992 tests OK |
-2024-01-18 | pvelesko | Ubuntu 22.04 | OpenCL / Aurora    | 17.0.0   | intel_compute_runtime/release/.stable-775.20 | dgpu opencl          | FAILED: Unit_hipMultiThreadStreams2 (ZE_RESULT_ERROR_OUT_OF_HOST_MEMORY) syncthreadsExitedThreads (Timeout) TestIndirectMappedHostAlloc (Failed) |
+2024-01-18 | pvelesko | Ubuntu 22.04 | Level Zero ICL / Aurora    | 17.0.0   | intel_compute_runtime/release/.stable-775.20 | dgpu opencl          | FAILED: Unit_hipMultiThreadStreams2 (ZE_RESULT_ERROR_OUT_OF_HOST_MEMORY) syncthreadsExitedThreads (Timeout) TestIndirectMappedHostAlloc (Failed) |
 
 ## Release Candidate 3
 
