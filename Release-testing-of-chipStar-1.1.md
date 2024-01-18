@@ -27,7 +27,7 @@ date        | tester  | OS           | Backend/Device                       | LL
 2024-01-18 | pvelesko | Ubuntu 22.04 | Level Zero ICL / Aurora    | 17.0.0   | intel_compute_runtime/release/.stable-775.20 | dgpu level0-imm          | FAILED: Unit_hipMultiThreadStreams2 (ZE_RESULT_ERROR_OUT_OF_HOST_MEMORY) syncthreadsExitedThreads (Timeout) TestIndirectMappedHostAlloc (Failed) |
 2024-01-18 | pvelesko | Ubuntu 22.04 | Level Zero RCL / Aurora    | 17.0.0   | intel_compute_runtime/release/.stable-775.20 | dgpu level0-reg          | FAILED: Unit_hipMultiThreadStreams2 (ZE_RESULT_ERROR_OUT_OF_HOST_MEMORY) syncthreadsExitedThreads (Timeout) TestIndirectMappedHostAlloc (Failed) |
 2024-01-18 | pvelesko | Ubuntu 22.04 | OpenCL / Aurora    | 17.0.0   | oneapi/eng-compiler/2023.12.15.002 intel_compute_runtime/release/.stable-775.20 + CHIP_SKIP_UNINIT=ON | dgpu opencl          | FAILED: syncthreadsExitedThreads (Timeout) RegressionTest302 (Timeout) TestAtomics (Timeout) TestForgottenModuleUnload (Failed) hipmath (Timeout) Histogram (Timeout) cuda-simpleAtomicIntrinsics (Timeout) | 
-2024-01-18 | pvelesko | Ubuntu 22.04 | OpenCL / Mali    | 17.0.0   | ARM Mali-G52 | igpu opencl          | 97 tests failed | 
+2024-01-18 | pvelesko | Ubuntu 22.04 | OpenCL / Mali    | 17.0.0   | ARM Mali-G52 | igpu opencl          | 101 tests failed | 
 
 
 ## Release Candidate 3
